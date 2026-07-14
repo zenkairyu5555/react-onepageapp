@@ -14,4 +14,4 @@ Used https://github.com/react-boilerplate/react-boilerplate.git
 2. **ReactJS** with **React-Router**  
 3. **Redux.js** with **Redux-Saga**      
 4. **styled-components**
-5. **Unit** & **Component Testing** using **Jest** and [**react-testing-library**](https://github.com/testing-library/react-testing-library)
+5. **Unit** & **Component Testing** using **Jest** and [**react-testing-library**](https://github.com/testing-library/react-testing-library)   
